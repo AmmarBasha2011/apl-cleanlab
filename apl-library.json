@@ -1,18 +1,19 @@
 {
-  "name": "cleanlab",
-  "version": "1.0.0",
-  "title": "مكتبة cleanlab للغة APL",
-  "description": "تنظيف بيانات التدريب تلقائيا. كلمات عربية للغة APL تلف حزمة cleanlab.",
-  "entry": "cleanlab_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cleanlab"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cleanlab"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cleanlab"
+ "name": "cleanlab",
+ "version": "1.0.0",
+ "title": "مكتبة cleanlab للغة APL",
+ "description": "تنظيف بيانات التدريب تلقائيا. كلمات عربية للغة APL تلف حزمة cleanlab.",
+ "entry": "cleanlab_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cleanlab"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cleanlab"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cleanlab",
+ "package": "cleanlab"
 }
